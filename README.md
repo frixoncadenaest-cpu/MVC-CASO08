@@ -3,8 +3,8 @@
 Proyecto desarrollado en pareja aplicando el patrón arquitectónico **Modelo - Vista - Controlador (MVC)** con **Python**, **PyQt6** y **Qt Designer**.
 
 ## Integrantes
-* **Frixon Cadena**
-* **Alex Lumbi**
+* **   Frixon Cadena**
+* **   Alex Lumbi **
 
 ## Caso Asignado
 * **Caso 08:** Sistema de Gestión de Inventario y Ventas de Papelería.
