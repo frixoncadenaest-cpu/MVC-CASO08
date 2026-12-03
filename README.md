@@ -56,24 +56,24 @@ Proyecto desarrollado en pareja aplicando el patrón arquitectónico **Modelo - 
 
 ### 1. Registro de Estudiantes (`registro_mvc` - Diapositiva 18)
 * **Prueba 1 (Guardar con campos vacíos -> campos en rojo):**
-  ![Prueba 1 Estudiantes](capturas/est_1.png)
+  ![Prueba 1 Estudiantes](Capturas/est_1.png)
 * **Prueba 2 (Celular inválido -> validación 10 dígitos y empezar con 09):**
-  ![Prueba 2 Estudiantes](capturas/est_2.png)
+  ![Prueba 2 Estudiantes](Capturas/est_2.png)
 * **Prueba 3 (Guardar dos estudiantes -> aparecen en la tabla):**
-  ![Prueba 3 Estudiantes](capturas/est_3.png)
+  ![Prueba 3 Estudiantes](Capturas/est_3.png)
 * **Prueba 4 (Repetir cédula -> aviso de cédula repetida):**
-  ![Prueba 4 Estudiantes](capturas/est_4.png)
+  ![Prueba 4 Estudiantes](Capturas/est_4.png)
 * **Prueba 5 (Eliminar uno, cerrar y abrir -> persistencia):**
-  ![Prueba 5 Estudiantes](capturas/est_5.png)
+  ![Prueba 5 Estudiantes](Capturas/est_5.png)
 
 ### 2. Caso 08 - Sistema de Papelería (`caso_08`)
 * **Prueba 1**
-  ![Prueba 1 Papelería](capturas/pap_1.png)
+  ![Prueba 1 Papelería](Capturas/pap_1.png)
 * **Prueba 2**
-  ![Prueba 2 Papelería](capturas/pap_2.png)
+  ![Prueba 2 Papelería](Capturas/pap_2.png)
 * **Prueba 3**
-  ![Prueba 3 Papelería](capturas/pap_3.png)
+  ![Prueba 3 Papelería](Capturas/pap_3.png)
 * **Prueba 4**
-  ![Prueba 4 Papelería](capturas/pap_4.png)
+  ![Prueba 4 Papelería](Capturas/pap_4.png)
 * **Prueba 5**
-  ![Prueba 5 Papelería](capturas/pap_5.png)
+  ![Prueba 5 Papelería](Capturas/pap_5.png)
