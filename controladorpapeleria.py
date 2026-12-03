@@ -1,1 +1,0 @@
-#class Controlador_papeleria:

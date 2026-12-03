@@ -1,0 +1,4 @@
+1,Cuaderno universitario,2.50,40
+2,Esfero azul,0.40,100
+3,Resma de papel,4.75,12
+4,Cartulina,0.25,100
